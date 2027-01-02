@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  vite@^5: 8.3.8
+  vite@^5: 8.4.6
   preact@^10: ^11.0.0
   rollup@^4: ^4.59.0
   mdast-util-to-hast@^13: ^13.2.1
@@ -495,7 +495,7 @@ packages:
     resolution: {integrity: sha512-m48lskIUJGlB6qUiYhDMI8nd2ngeidz2U4nKTjqI13cFMu5rH8JeEILPkDtK9Fk/TjBA2pkj8AlbenqDaKu+ww==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: 8.3.8
+      vite: 8.4.6
       vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vue/compiler-core@3.5.44':
